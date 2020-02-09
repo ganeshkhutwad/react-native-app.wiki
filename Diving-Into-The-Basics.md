@@ -61,3 +61,7 @@ same as react
 
 3. In React Native now also supports "id" instead of "key". Try "uid"
 
+### Working with Touchable Components (onPress doesn't work with such components)
+<TouchableOpacity /> and there so many component like it with different uses.
+
+### Adding a Modal Overlay
